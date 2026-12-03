@@ -75,7 +75,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
     <version.asciidoctorj>3.0.1</version.asciidoctorj> <!-- NOTE: Check for updates that fixes included CVE in jruby-stdlib 9.4.14.0 ! Upgrading to jruby 10 would require Java 21 (see "https://github.com/asciidoctor/asciidoctorj/pull/1308"). -->
-    <version.asciidoctorj-pdf>2.3.27</version.asciidoctorj-pdf>
+    <version.asciidoctorj-pdf>2.3.28</version.asciidoctorj-pdf>
     <version.assertj>3.27.7</version.assertj>
     <version.glassfish.jaxb-runtime>4.0.9</version.glassfish.jaxb-runtime>
     <version.jackson-databind>2.23.0</version.jackson-databind>
@@ -392,7 +392,7 @@
         <!-- Store build timestamp in property (required for file export) -->
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>build-helper-maven-plugin</artifactId>
-        <version>3.8.0</version>
+        <version>3.9.0</version>
         <executions>
           <execution>
             <id>build-timestamp-execution</id>
@@ -988,7 +988,7 @@
             <!-- Transform SBOM XML to HTML -->
             <groupId>org.codehaus.mojo</groupId>
             <artifactId>xml-maven-plugin</artifactId>
-            <version>1.4.0</version>
+            <version>1.4.1</version>
             <executions>
               <execution>
                 <phase>package</phase>
