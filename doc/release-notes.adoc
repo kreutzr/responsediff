@@ -5,8 +5,7 @@
 
 image::img/responsediff-logo_320x160.png[ResponseDiff]
 
-
-== V1.6.2 (2026-xx-xx)
+== V1.6.3 (2027-xx-xx)
 === Type
 This is a regular maintenance release.
 
@@ -21,6 +20,19 @@ This is a regular maintenance release.
 === Bug fixes
 
 * ...
+
+=== External libraries
+
+* ...
+
+=== Known issues
+
+* ...
+
+
+== V1.6.2 (2026-12-31)
+=== Type
+This is a regular maintenance release.
 
 === External libraries
 
@@ -41,10 +53,6 @@ This is a regular maintenance release.
 * Upgrade mockito-core from 5.23.0 to 5.25.0
 * Upgrade mockito-junit-jupiter from 5.23.0 to 5.25.0
 * Upgrade slf4j from 2.0.19 to 2.0.20
-
-=== Known issues
-
-* ...
 
 
 == V1.6.1 (2026-09-04)
