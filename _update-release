@@ -9,13 +9,15 @@
 # - doc/start_*
 # - SECURITY.md
 #
+# kate pom.xml doc/release-notes.adoc doc/manual_* doc/start-* SECURITY.md
+#
 # Commit and push as "v1.x.0"
 #
 # Run this script and zip updated "ResponseDiff/" folder.
 #
 # Log in to github (if not already done)
 #
-# Draft a release in GitHub with new tag "v1.x.0"
+# Draft a release in GitHub (Releases) with new tag "v1.x.0"
 # => - Follow link "Releases"
 #    - Click "draft new release"
 #    - Set a new tag "v.1.x.0"
@@ -37,6 +39,7 @@
 # Commit and push as "v1.x.1-SNAPSHOT"
 #
 ## =================================================================
+
 # -------------------------------------------------------
 # Build the new version
 # -------------------------------------------------------
